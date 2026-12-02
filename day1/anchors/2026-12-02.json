@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "merkle_root": "c9b7e7782f3ce8b1eb1cb56f3b450eb122738cd20fcbb74216676b625ed0d55f",
+  "leaves": 6341,
+  "files": {
+    "probe-round-1.jsonl": {
+      "lines": 6337,
+      "file_sha256": "c5eda18b0006ca9e8922e3e524ebea7005433a9509a884bd678caa5df544db24"
+    },
+    "receipts.jsonl": {
+      "lines": 4,
+      "file_sha256": "e535cc6e87e187d4da770a64fe4f932f2fe74a595d2da54d712f59021dc05648"
+    }
+  },
+  "chain": "base (eip155:8453)",
+  "tx": "0x7d46170cc3bb83c060101a9e94aff730a970ea373d41b1e7317cc8255b911fb7",
+  "anchored_by": "0x7D431E7Eaeb55482fdF4B8962D18fEE3b02E1280",
+  "how_to_verify": "sha256 each line of each file as leaves; pair-concat-hash upward (odd leaf pairs with itself); root must equal last 32 bytes of tx calldata"
+}
